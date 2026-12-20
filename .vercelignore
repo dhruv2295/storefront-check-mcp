@@ -1,0 +1,9 @@
+.git/
+node_modules/
+.vercel/
+.env*
+.DS_Store
+*.log
+test/
+dist/
+generated/
