@@ -6,7 +6,7 @@ import test from "node:test";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 import { handler } from "../src/http.js";
-import { makeServer } from "../src/server.js";
+import { makeServer } from "../src/connector.js";
 import { createChecker } from "../src/lookup.js";
 import { reportSchema } from "../src/model.js";
 import { toCsv } from "../src/csv.js";
